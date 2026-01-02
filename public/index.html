@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mukh-Lipi: Talking Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Mukh-Lipi</h1>
+            <p>Speak to fill your form</p>
+        </header>
+
+        <!-- Main Actions -->
+        <div class="action-buttons">
+            <button id="micBtn" class="big-btn mic-btn">
+                🎤 <br> Tap to Speak
+            </button>
+            <button id="scanBtn" class="big-btn scan-btn" onclick="document.getElementById('idInput').click()">
+                📷 <br> Scan ID
+            </button>
+            <input type="file" id="idInput" accept="image/*" style="display: none;">
+        </div>
+
+        <!-- Status Message -->
+        <div id="status" class="status-box">Ready...</div>
+
+        <!-- The Form -->
+        <div class="form-card">
+            <h2>Application Details</h2>
+            <form id="govForm">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" id="name" placeholder="Name will appear here...">
+                </div>
+                <div class="form-group">
+                    <label>Age</label>
+                    <input type="number" id="age" placeholder="Age...">
+                </div>
+                <div class="form-group">
+                    <label>City</label>
+                    <input type="text" id="city" placeholder="City...">
+                </div>
+                <div class="form-group">
+                    <label>Purpose</label>
+                    <input type="text" id="purpose" placeholder="Purpose...">
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
